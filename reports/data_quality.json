@@ -1,0 +1,14 @@
+{
+  "Fixed": {
+    "readings_read": 2172,
+    "repeats_removed": 12,
+    "rejected": 28,
+    "kept": 2132
+  },
+  "Sensor": {
+    "readings_read": 2178,
+    "repeats_removed": 18,
+    "rejected": 25,
+    "kept": 2135
+  }
+}

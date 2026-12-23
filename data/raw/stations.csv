@@ -1,0 +1,7 @@
+station_code,station_name,area_type
+AQ01,Bus Stand,Traffic
+AQ02,University Road,Residential
+AQ03,Industrial Estate,Industry
+AQ04,Railway Station,Traffic
+AQ05,City Park,Residential
+AQ06,Old Market,Commercial
