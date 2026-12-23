@@ -17,3 +17,7 @@ make test
 - `reports/data_quality.json`: the counts for each network
 
 A repeat is the same station and hour again; the first one is kept. A reading is rejected when its station is not in `stations.csv`, its value is blank, or its value is below 0 or above 900.
+
+## How to rebuild
+
+On a fresh copy, run `make setup` and then `make data describe`. This makes the clean data, the tables in `reports/air/` and the charts in `reports/charts/` again from `data/raw/`. The note `reports/air_review.md` is written by hand from those reports.
