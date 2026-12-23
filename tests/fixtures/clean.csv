@@ -1,0 +1,11 @@
+station_code,station_name,reading_time,reading_date,hour,pm25,network
+AQ01,Bus Stand,2025-11-01 07:00,2025-11-01,7,100,Fixed
+AQ01,Bus Stand,2025-11-01 08:00,2025-11-01,8,120,Fixed
+AQ01,Bus Stand,2025-11-01 09:00,2025-11-01,9,80,Fixed
+AQ01,Bus Stand,2025-11-02 07:00,2025-11-02,7,30,Fixed
+AQ01,Bus Stand,2025-11-02 08:00,2025-11-02,8,50,Fixed
+AQ02,University Road,2025-11-01 07:00,2025-11-01,7,90,Fixed
+AQ02,University Road,2025-11-01 08:00,2025-11-01,8,90,Fixed
+AQ02,University Road,2025-11-01 09:00,2025-11-01,9,90,Fixed
+AQ02,University Road,2025-11-02 07:00,2025-11-02,7,20,Fixed
+AQ02,University Road,2025-11-02 08:00,2025-11-02,8,40,Fixed

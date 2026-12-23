@@ -1,0 +1,7 @@
+station_code,station_name,readings,avg_pm25,poor_days
+AQ01,Bus Stand,706,95.6,19
+AQ02,University Road,714,136.5,30
+AQ03,Industrial Estate,712,65.3,0
+AQ04,Railway Station,712,84.5,11
+AQ05,City Park,714,90.5,16
+AQ06,Old Market,709,67.5,0
